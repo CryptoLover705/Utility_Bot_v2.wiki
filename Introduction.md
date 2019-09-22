@@ -7,7 +7,7 @@ Utility Bot v2 offers (non-exhaustive list):
 * 🗳️ ~~Support for Discordbots.org votes with rewards~~ Coming soon
 * Utility Bot also adds a new mention like @everyone and @here, the @someone, which allows you to pick a random member of the server!
 ### Many commands
-Utility Bot has a lot of features, with 7 main categories:
+Utility Bot has a lot of features, with 6 main categories:
 * 👩‍💼 Administration: slowmode, welcome, addcommand, automod, backup and 11 more! 
 * 🚓 Moderation: see-warns, setlogs, checkinvites, poll, and 6 more! 
 * 🎵 Music: play, skip, queue, skip, and 7 more! 
