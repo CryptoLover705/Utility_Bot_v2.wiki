@@ -18,3 +18,4 @@ Utility Bot has a lot of features, with 6 main categories:
 See the full commands list
 ### A powerful Dashboard
 Utility Bot has its own dashboard which also offers many features! The dashboard runs with Express and EJS!
+![Server setup](https://github.com/CryptoLover705/Utility_Bot_v2/blob/master/db1.png)
